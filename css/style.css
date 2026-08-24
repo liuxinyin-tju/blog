@@ -641,6 +641,8 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .art-snow    { background: linear-gradient(160deg, #cfe8ff, #ffd9e8 45%, #ffffff 88%); }
 .art-forest  { background: linear-gradient(160deg, #dff0d6, #76a878 45%, #2f5d3a 82%); }
 .art-slice   { background: linear-gradient(135deg, #ff5f6d 0%, #ffc371 28%, #36d1dc 58%, #5b86e5 100%); }
+.art-yantai  { background: linear-gradient(160deg, #b8dce6, #5a9db0 42%, #2a6d82 78%, #0e4a5a); }
+.art-autumn  { background: linear-gradient(160deg, #f0c674, #c46e2a 45%, #9a3a1a 78%, #4a1a0a); }
 
 /* —— 灯箱 —— */
 .lightbox {
