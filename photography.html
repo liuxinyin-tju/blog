@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>摄影 · 拾光 SHIGUANG</title>
+  <meta name="description" content="拾光摄影作品集 — 风光、城市、自然与抽象光影。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-nav" id="siteNav">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">拾光<span class="dot">.</span><span class="logo-en">SHIGUANG</span></a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="nav-link"><span class="idx">01</span>首页</a></li>
+          <li><a href="blog.html" class="nav-link"><span class="idx">02</span>博客</a></li>
+          <li><a href="photography.html" class="nav-link active"><span class="idx">03</span>摄影</a></li>
+          <li><a href="game.html" class="nav-link"><span class="idx">04</span>小游戏</a></li>
+        </ul>
+      </nav>
+      <a href="photography.html" class="nav-cta">看作品</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="菜单"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="page-head page">
+    <span class="eyebrow reveal">Gallery</span>
+    <h1 class="reveal" data-delay="1">把瞬间留在<em>光</em>里</h1>
+    <p class="lede reveal" data-delay="2">每一张照片，都是某个时刻被我私藏的一束光。点击任意作品可放大细看，也可以用键盘左右键切换。</p>
+  </section>
+
+  <section class="page" style="padding-bottom:60px;">
+    <div class="filter-bar reveal" id="filterBar">
+      <button class="filter-btn active" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="风光">风光</button>
+      <button class="filter-btn" data-filter="城市">城市</button>
+      <button class="filter-btn" data-filter="自然">自然</button>
+      <button class="filter-btn" data-filter="抽象">抽象</button>
+    </div>
+
+    <div class="gallery" id="gallery">
+      <figure class="photo-item reveal" data-cat="风光" data-title="暮色海岸" data-desc="摄于南岸，日落后十七分钟">
+        <div class="photo-art art-dusk" style="aspect-ratio:4/5"></div>
+        <figcaption class="photo-caption"><div class="t">暮色海岸</div><div class="c">风光 · 2026</div></figcaption>
+      </figure>
+
+      <figure class="photo-item reveal" data-cat="风光" data-title="雾岭" data-desc="清晨六点，群山还没醒来">
+        <div class="photo-art art-mist" style="aspect-ratio:1/1"></div>
+        <figcaption class="photo-caption"><div class="t">雾岭</div><div class="c">风光 · 2026</div></figcaption>
+      </figure>
+
+      <figure class="photo-item reveal" data-cat="城市" data-title="城市霓虹" data-desc="雨夜，霓虹在积水里碎成另一座城">
+        <div class="photo-art art-neon" style="aspect-ratio:4/5"></div>
+        <figcaption class="photo-caption"><div class="t">城市霓虹</div><div class="c">城市 · 2026</div></figcaption>
+      </figure>
+
+      <figure class="photo-item reveal" data-cat="自然" data-title="金色麦田" data-desc="风经过时，整片田野都在低声说话">
+        <div class="photo-art art-field" style="aspect-ratio:1/1"></div>
+        <figcaption class="photo-caption"><div class="t">金色麦田</div><div class="c">自然 · 2025</div></figcaption>
+      </figure>
+
+      <figure class="photo-item reveal" data-cat="自然" data-title="深海" data-desc="下潜到光线开始消失的深度">
+        <div class="photo-art art-sea" style="aspect-ratio:4/5"></div>
+        <figcaption class="photo-caption"><div class="t">深海</div><div class="c">自然 · 2025</div></figcaption>
+      </figure>
+
+      <figure class="photo-item reveal" data-cat="城市" data-title="樱花街" data-desc="花期只有一周，幸好我赶上了">
+        <div class="photo-art art-sakura" style="aspect-ratio:1/1"></div>
+        <figcaption class="photo-caption"><div class="t">樱花街</div><div class="c">城市 · 2025</div></figcaption>
+      </figure>
+
+      <figure class="photo-item reveal" data-cat="风光" data-title="荒漠星轨" data-desc="长曝四十分钟，看星空缓慢旋转">
+        <div class="photo-art art-desert" style="aspect-ratio:4/5"></div>
+        <figcaption class="photo-caption"><div class="t">荒漠星轨</div><div class="c">风光 · 2024</div></figcaption>
+      </figure>
+
+      <figure class="photo-item reveal" data-cat="自然" data-title="雪山晨曦" data-desc="第一缕光落在山脊上的那一刻">
+        <div class="photo-art art-snow" style="aspect-ratio:1/1"></div>
+        <figcaption class="photo-caption"><div class="t">雪山晨曦</div><div class="c">自然 · 2024</div></figcaption>
+      </figure>
+
+      <figure class="photo-item reveal" data-cat="自然" data-title="森林晨雾" data-desc="雾在林间缓慢游走，像活的呼吸">
+        <div class="photo-art art-forest" style="aspect-ratio:4/5"></div>
+        <figcaption class="photo-caption"><div class="t">森林晨雾</div><div class="c">自然 · 2024</div></figcaption>
+      </figure>
+
+      <figure class="photo-item reveal" data-cat="抽象" data-title="光的切片" data-desc="把光剪开，看见它本来的颜色">
+        <div class="photo-art art-slice" style="aspect-ratio:1/1"></div>
+        <figcaption class="photo-caption"><div class="t">光的切片</div><div class="c">抽象 · 2026</div></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 灯箱 -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lbClose" aria-label="关闭">✕</button>
+    <div class="lightbox-stage">
+      <div class="photo-art" id="lbArt" style="aspect-ratio:4/5"></div>
+      <div class="lightbox-info">
+        <div>
+          <h3 id="lbTitle">暮色海岸</h3>
+          <p id="lbDesc">摄于南岸</p>
+        </div>
+        <p id="lbCounter" style="font-family:var(--mono)">01 / 10</p>
+      </div>
+    </div>
+    <button class="lightbox-nav prev" id="lbPrev" aria-label="上一张">‹</button>
+    <button class="lightbox-nav next" id="lbNext" aria-label="下一张">›</button>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-wordmark">拾光<em>·</em>SHIGUANG</div>
+        <div class="footer-col">
+          <h5>页面</h5>
+          <a href="index.html">首页</a>
+          <a href="blog.html">博客</a>
+          <a href="photography.html">摄影</a>
+          <a href="game.html">小游戏</a>
+        </div>
+        <div class="footer-col">
+          <h5>关于</h5>
+          <a href="#">关于我</a>
+          <a href="#">联系</a>
+          <a href="#">RSS 订阅</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> 拾光 SHIGUANG · 用光与字记录生活</span>
+        <span>Made with 光影 &amp; 热爱</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

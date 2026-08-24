@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>记忆画廊 · 拾光 SHIGUANG</title>
+  <meta name="description" content="拾光内置小游戏 — 记忆画廊翻牌游戏。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-nav" id="siteNav">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">拾光<span class="dot">.</span><span class="logo-en">SHIGUANG</span></a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="nav-link"><span class="idx">01</span>首页</a></li>
+          <li><a href="blog.html" class="nav-link"><span class="idx">02</span>博客</a></li>
+          <li><a href="photography.html" class="nav-link"><span class="idx">03</span>摄影</a></li>
+          <li><a href="game.html" class="nav-link active"><span class="idx">04</span>小游戏</a></li>
+        </ul>
+      </nav>
+      <a href="photography.html" class="nav-cta">看作品</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="菜单"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="page-head page">
+    <span class="eyebrow reveal">Playground</span>
+    <h1 class="reveal" data-delay="1">记忆<em>画廊</em></h1>
+    <p class="lede reveal" data-delay="2">一场关于光影与记忆的小游戏。翻开卡片，找出成对的画面符号，看看你能用最少的步数完成挑战。</p>
+  </section>
+
+  <section class="page" style="padding-bottom:80px;">
+    <div class="game-layout">
+      <aside class="game-aside reveal">
+        <h2>翻牌 · 配对 · 挑战记性</h2>
+        <p>一共 8 组符号，全部翻成对即可通关。卡片背面是「拾光」的赤陶色，正面藏着各种与光影有关的符号。</p>
+        <ul class="game-rules">
+          <li>点击卡片将它翻开。</li>
+          <li>连续翻开两张相同即配对成功。</li>
+          <li>不相同的卡片会自动盖回。</li>
+          <li>步数越少、用时越短越好。</li>
+        </ul>
+      </aside>
+
+      <div class="reveal" data-delay="1">
+        <div class="hud">
+          <div class="hud-item"><div class="k">步数</div><div class="v" id="moves">0</div></div>
+          <div class="hud-item"><div class="k">用时</div><div class="v" id="timer">00:00</div></div>
+          <div class="hud-item"><div class="k">已配对</div><div class="v" id="matched">0 / 8</div></div>
+        </div>
+
+        <div class="game-board" id="board"></div>
+
+        <div class="game-actions">
+          <button class="btn btn-primary" id="restartBtn">重新开始 ↻</button>
+          <button class="btn btn-ghost" id="shuffleBtn">洗牌 🔀</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 胜利弹窗 -->
+  <div class="win-overlay" id="winOverlay">
+    <div class="win-card">
+      <div class="trophy">🏆</div>
+      <h3>记忆通关！</h3>
+      <p class="stats" id="winStats">用时 00:42 · 步数 18</p>
+      <p class="best" id="winBest"></p>
+      <button class="btn btn-primary" id="winAgain">再来一局</button>
+    </div>
+  </div>
+
+  <canvas id="confetti"></canvas>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-wordmark">拾光<em>·</em>SHIGUANG</div>
+        <div class="footer-col">
+          <h5>页面</h5>
+          <a href="index.html">首页</a>
+          <a href="blog.html">博客</a>
+          <a href="photography.html">摄影</a>
+          <a href="game.html">小游戏</a>
+        </div>
+        <div class="footer-col">
+          <h5>关于</h5>
+          <a href="#">关于我</a>
+          <a href="#">联系</a>
+          <a href="#">RSS 订阅</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> 拾光 SHIGUANG · 用光与字记录生活</span>
+        <span>Made with 光影 &amp; 热爱</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
